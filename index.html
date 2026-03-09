@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أحمد مالك للتنمية الذاتية</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <style>
+        /* التنسيقات الأساسية والمتغيرات اللونية */
+        :root {
+            --primary-color: #18bc9c; /* أخضر زمردي للتحفيز */
+            --secondary-color: #2c3e50; /* أزرق داكن للثقة */
+            --bg-color: #f4f7f6; /* لون خلفية مريح للعين */
+            --text-color: #333;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Cairo', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        /* تنسيق شريط التنقل (الهيدر) */
+        header {
+            background-color: var(--secondary-color);
+            color: white;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            color: var(--primary-color);
+            font-weight: 900;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 700;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: var(--primary-color);
+        }
+
+        /* تنسيق القسم الرئيسي (الواجهة) */
+        .hero {
+            text-align: center;
+            padding: 4rem 2rem;
+            background: linear-gradient(135deg, var(--secondary-color), #34495e);
+            color: white;
+        }
+
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .btn {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 10px 25px;
+            border: none;
+            border-radius: 25px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            cursor: pointer;
+            text-decoration: none;
+            transition: transform 0.3s, background 0.3s;
+            box-shadow: 0 4px 6px rgba(24, 188, 156, 0.4);
+        }
+
+        .btn:hover {
+            background-color: #128f76;
+            transform: translateY(-3px); /* حركة خفيفة للأزرار */
+        }
+
+        /* تنسيق تطبيق الأهداف (التفاعلي) */
+        .app-section {
+            max-width: 600px;
+            margin: 3rem auto;
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+        }
+
+        .app-section h3 {
+            text-align: center;
+            color: var(--secondary-color);
+            margin-bottom: 1.5rem;
+        }
+
+        .input-group {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .input-group input {
+            flex: 1;
+            padding: 12px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-size: 1rem;
+            outline: none;
+            transition: border-color 0.3s;
+        }
+
+        .input-group input:focus {
+            border-color: var(--primary-color);
+        }
+
+        ul#goalList {
+            list-style: none;
+        }
+
+        ul#goalList li {
+            background: var(--bg-color);
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-right: 4px solid var(--primary-color);
+            transition: opacity 0.3s;
+        }
+
+        ul#goalList li.completed {
+            opacity: 0.6;
+            text-decoration: line-through;
+            border-right-color: #95a5a6;
+        }
+
+        .action-btns button {
+            background: none;
+            border: none;
+            cursor: pointer;
+            margin-right: 10px;
+            font-size: 1rem;
+            color: var(--secondary-color);
+        }
+
+        /* تنسيق الفوتر (أسفل الصفحة) */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background-color: var(--secondary-color);
+            color: white;
+            margin-top: auto;
+        }
+
+        /* التصميم المتجاوب للهواتف */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+            .hero h2 {
+                font-size: 2rem;
+            }
+            .input-group {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>أحمد مالك</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#app">أهدافي</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h2>اكتشف أفضل نسخة من نفسك</h2>
+        <p>مرحباً بك في المنصة الأولى للتنمية الذاتية. نحن هنا لنساعدك على تنظيم وقتك، وتحديد أهدافك، والوصول إلى القمة.</p>
+        <a href="#app" class="btn">ابدأ رحلتك الآن</a>
+    </section>
+
+    <section class="app-section" id="app">
+        <h3>🎯 متتبع الأهداف اليومية</h3>
+        <div class="input-group">
+            <input type="text" id="goalInput" placeholder="اكتب هدفك هنا... (مثال: قراءة 20 صفحة)">
+            <button class="btn" onclick="addGoal()">إضافة الهدف</button>
+        </div>
+        <ul id="goalList">
+            </ul>
+    </section>
+
+    <footer>
+        <p>جميع الحقوق محفوظة &copy; 2026 أحمد مالك للتنمية الذاتية</p>
+    </footer>
+
+    <script>
+        // دالة لإضافة هدف جديد إلى القائمة
+        function addGoal() {
+            // جلب القيمة التي كتبها المستخدم
+            const input = document.getElementById('goalInput');
+            const goalText = input.value.trim();
+
+            // التحقق من أن الحقل ليس فارغاً
+            if (goalText === '') {
+                alert('يرجى كتابة هدف أولاً!');
+                return;
+            }
+
+            // إنشاء عنصر جديد للقائمة (li)
+            const li = document.createElement('li');
+            
+            // إضافة النص والأزرار (إنجاز / حذف)
+            li.innerHTML = `
+                <span>${goalText}</span>
+                <div class="action-btns">
+                    <button onclick="toggleComplete(this)" title="إنجاز">✅</button>
+                    <button onclick="deleteGoal(this)" title="حذف">❌</button>
+                </div>
+            `;
+
+            // إضافة العنصر الجديد إلى القائمة
+            document.getElementById('goalList').appendChild(li);
+
+            // تفريغ الحقل بعد الإضافة
+            input.value = '';
+        }
+
+        // دالة لتغيير حالة الهدف (مكتمل / غير مكتمل)
+        function toggleComplete(button) {
+            const li = button.parentElement.parentElement; // الوصول لعنصر القائمة الأساسي
+            li.classList.toggle('completed'); // إضافة أو إزالة كلاس "مكتمل" للتصميم
+        }
+
+        // دالة لحذف الهدف
+        function deleteGoal(button) {
+            const li = button.parentElement.parentElement;
+            li.remove(); // مسح العنصر من الصفحة
+        }
+    </script>
+
+</body>
+</html>
